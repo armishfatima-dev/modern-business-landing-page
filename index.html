@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Business Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for crisp, professional typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Enterprise<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact" class="btn-nav">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>We build strategies that grow your business.</h1>
+                <p>Empowering forward-thinking companies with data-driven consulting, innovative web solutions, and modern design dynamics.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary">Work With Us</a>
+                    <a href="#services" class="btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero-image.jpg" alt="Business Growth Graphic" class="responsive-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Who We Are</h2>
+                <p>We are a team of dedicated professionals turning complex challenges into seamless digital and operational realities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Expertise</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Strategic Consulting</h3>
+                    <p>Tailored market analysis and business blueprints to accelerate your market positioning and revenue growth.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Web Development</h3>
+                    <p>High-performance, beautifully structured websites crafted with modern code to captivate your digital audience.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Brand Architecture</h3>
+                    <p>Creating formidable, unforgettable visual identities that communicate authority and trust from day one.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section">
+        <div class="container compact-form-container">
+            <div class="section-header">
+                <h2>Let's Connect</h2>
+                <p>Ready to take your project to the next level? Drop us a line.</p>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5" required placeholder="Tell us about your business goals..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Enterprise Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
